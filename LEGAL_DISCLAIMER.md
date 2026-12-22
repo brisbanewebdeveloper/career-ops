@@ -2,17 +2,17 @@
 
 ## 1. Nature of the Project
 
-`career-ops` is a collection of Markdown prompts, Node.js scripts, and HTML templates. It is strictly a local execution tool. The maintainers do not host, deploy, or operate an AI system, nor do we provide API access to Large Language Models (LLMs).
+`career-ops` is a collection of Markdown prompts, Node.js scripts, and HTML templates. `career-ops` runs on your machine. The maintainers do not host, deploy, or operate an AI system, nor do we provide API access to Large Language Models (LLMs). The maintainer does operate one shared service: a listings server that the scanner queries for job postings if you choose to. Its [privacy notice](https://career-ops.org/privacy#index-server) describes what it receives and keeps.
 
-Users download the code, run it on their own machines, and connect it to their own AI provider (Anthropic, OpenAI, or any other). The maintainers have no visibility into, control over, or responsibility for how the tool is used after download.
+Users download the code, run it on their own machines, and connect it to their own AI provider (Anthropic, OpenAI, or any other). Apart from what the listings server receives, the maintainers have no visibility into, control over, or responsibility for how the tool is used after download.
 
 ## 2. Data Privacy (GDPR)
 
-The maintainers do not act as a Data Controller or Data Processor under GDPR or any other data protection regulation.
+For the local tool, the maintainers do not act as a Data Controller or Data Processor: your CV, contact details and career history are processed on your machine and sent only to the AI provider you chose and the employers you apply to. For the shared listings server, the controller is named in its [privacy notice](https://career-ops.org/privacy#index-server).
 
 - All Personal Identifiable Information (PII) you input — CVs, contact details, career history — is processed locally on your machine.
 - When you use an AI CLI tool (Claude Code, Codex, OpenCode), your data is sent directly to the AI provider you chose. Review their privacy policies.
-- We do not collect analytics, telemetry, or usage data of any kind.
+- We do not collect analytics or usage data from the tool. If you choose to search the shared map, the listings server receives your search filters and does not store the text of your search; it only counts requests per address, under a random daily fingerprint, to enforce usage limits. You can turn it off with `index: off`.
 - API keys, credentials, and personal files are gitignored by default. Never commit them to a public fork.
 
 ## 3. AI Model Behavior
@@ -67,6 +67,18 @@ As stated in the [LICENSE](LICENSE) file:
 
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## 10. Changes
+## 10. Trademark
+
+The "career-ops" name and brand identity are separate from the MIT
+license that governs the source code. The MIT license grants broad
+rights to use, modify, and redistribute the code; it does not grant
+rights to use the project name in commercial product naming,
+endorsement claims, or affiliation messaging.
+
+See [TRADEMARK.md](TRADEMARK.md) for permitted uses, restricted uses,
+and how to request written permission for commercial naming or
+endorsement.
+
+## 11. Changes
 
 This disclaimer may be updated as the project evolves. Users are encouraged to review it periodically.
